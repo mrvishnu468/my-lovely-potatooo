@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Potatoooo ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffdde1,#ffc3a0);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+padding:30px;
+color:#5c2a38;
+overflow-x:hidden
+}
+
+@keyframes bg{
+0%{background-position:0 50%}
+50%{background-position:100% 50%}
+100%{background-position:0 50%}
+}
+
+.container{
+max-width:850px;
+margin:auto;
+background:rgba(255,255,255,.25);
+padding:30px;
+border-radius:25px;
+text-align:center
+}
+
+h1{
+color:#8b1e3f
+}
+
+/* ===== EXISTING CARDS (UNCHANGED) ===== */
+.card,.reason,.giftmsg,.memory,.future{
+display:none;
+background:rgba(255,255,255,.6);
+padding:18px;
+border-radius:15px;
+margin-top:15px
+}
+
+button{
+padding:10px 18px;
+margin:6px;
+border:none;
+border-radius:20px;
+background:#ff4d6d;
+color:#fff;
+cursor:pointer
+}
+
+#countdown{
+font-size:1.4rem;
+font-weight:700;
+margin:15px
+}
+
+.heart{
+position:fixed;
+animation:float 6s linear forwards
+}
+
+@keyframes float{
+from{transform:translateY(100vh)}
+to{transform:translateY(-100px)}
+}
+
+img.slide{
+max-width:50%;
+border-radius:15px;
+margin-top:10px
+}
+
+/* VAULT SCREEN (UNCHANGED) */
+
+#vaultScreen{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(-45deg,#050505,#0a0a1f,#150027,#000);
+background-size:400% 400%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+z-index:99999;
+animation:bg 12s ease infinite;
+}
+
+#vaultCountdown{
+font-size:2rem;
+font-weight:bold;
+margin-top:20px;
+color:gold;
+}
+
+.vaultLock{
+font-size:120px;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%,100%{transform:scale(1)}
+50%{transform:scale(1.08)}
+}
+
+/* ===== ONLY FIX FOR REASON CARD ===== */
+.reason{
+display:none;
+background:rgba(255,255,255,.6);
+padding:18px;
+border-radius:15px;
+margin-top:15px;
+font-size:18px;
+text-align:center;
+line-height:1.6;
+opacity:0;
+transition:opacity 0.4s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="vaultScreen">
+<div class="vaultLock">🔒</div>
+<h1>Birthday Vault</h1>
+<div id="vaultCountdown">Loading...</div>
+</div>
+
+<div id="mainWebsite" style="display:none;">
+
+<audio id="bgmusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Potatoooo ❤️</h1>
+
+<div style="margin-bottom:30px;"></div>
+
+<p>To my one and only cutest <b>Hübsche Dame</b> in the whole universe ❤️😘</p>
+
+<br>
+
+<button onclick="toggle('letter')">💌 Birthday Letter</button>
+<button onclick="showReason()">💖 Why You're Special</button>
+<button onclick="toggle('memory')">📸 Favorite Memory</button>
+<button onclick="toggle('future')">✨ Future Wish</button>
+
+<!-- LETTER (UNCHANGED) -->
+<div id="letter" class="card" style="text-align:left;">
+
+<p style="text-align:center;"><b>Happy Birthday Potatoooo ❤️😘😘</b></p>
+
+<br><br>
+
+<p>This is one of many birthdays we will celebrate together but this is the first birthday in our relationship.</p>
+<p>I can't belive its been almost a year manam kalasi.And I enjoyed every second of your presence.</p>
+<p>U make the happiest man sirii and u do that without even trying.Mana relation is smtg I only dreamed of but finally we are a couple and not a single day goes by without me thinking how blessed i am to have you <b>"THE LADY OF MY LIFE"</b>by myside.</p>
+<p>Like I always say your <b>MY PRINCESS👑👑</b> and <b> MY ONLY PRIORITY</b>.</p>
+<p>And I hope ee coming year and for the many to come lo that i am be worthy of having you as my "girlfriend" untill the day come when i can shout to the whole world and say you as my <b>"WIFEY"💍💍</b>.</p>
+<p>And ofc ee year motham nuv fulllllll gaaa njoy cheyali and nen aa prathi danilo part avali .</p><br>
+
+<p style="text-align:center;"><b>I loveeeeeeeeee youuuuuuuuuuuuuuuuu sooooooooooooooooooooooo muchhhhhhhhhhhhhhhhhhhh nanna ❤️</b></p>
+
+</div>
+
+<!-- ONLY FIXED CARD -->
+<div id="reason" class="reason"></div>
+
+<!-- OTHERS (UNCHANGED) -->
+<div id="memory" class="memory">
+Favourite memory kana nak favourite category of memories vuntai and u will remain the sole queen for it.</p><p>Because U are the sole reason i smile thses days and i love that fact every bit of it.</p><p> So my favourite memory is also my favourite person and that is U.</p> <p>Every moment i am with you is my favourite,Every thought of U is my favourite.</p><br><br><p style="text-align:center;"><b>"U R MY FAVOURITE MEMORY<PRESENT AND FUTURE</p>"
+</div>
+
+<div id="future" class="future">
+✨I want <b>US</b> siri in everything.✨<br><br></p><p>Em chesina i want to be with u and manam anukunaa ani goals reach avali <b>TOGETHER</B>😁😘.</p><p>Mana pets-2 dogs and 1 cat ofc iddaram clean duty lo vuntam anukoo,our own house,our own family.</p><p>chinna panulu nunchi pedha life goals dhaka ani neethone cheyali siriii</p><B><p>love youuuu nanna😘❤️😘😘</B></p>
+</div>
+
+<h3 style="margin-top:20px">📸 MY POTATOOOOO❤️❤️</h3>
+
+<img id="slide" class="slide" src="photo1.jpg">
+
+<div style="font-size:60px;cursor:pointer;margin-top:20px" onclick="gift()">🎁</div>
+
+<div id="giftmsg" class="giftmsg">
+🌹 <P>Surprise! You are loved more than words can describe that's why let me show my love in actions nanna</P><p style="text-align:center;"><b>I LOVE YOU POTATO❤️<B></P>
+</div>
+
+<div id="midnight" class="card">
+🎉 Happy Birthday Potatoooo! The countdown is over! 🎉
+</div>
+
+</div>
+</div>
+
+<script>
+
+/* VAULT (UNCHANGED) */
+const unlockDate = new Date(2026,5,17,0,0,0).getTime();
+
+function updateVault(){
+let now = new Date().getTime();
+let distance = unlockDate - now;
+
+if(distance <= 0){
+
+document.getElementById("vaultScreen").style.display="none";
+document.getElementById("mainWebsite").style.display="block";
+document.getElementById("midnight").style.display="block";
+
+let music = document.getElementById("bgmusic");
+if(music){
+    music.volume = 0.6;
+    music.play().catch(()=>{});
+}
+
+return;
+}
+
+let h=Math.floor(distance/(1000*60*60));
+let m=Math.floor((distance%(1000*60*60))/(1000*60));
+let s=Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("vaultCountdown").innerHTML =
+h+"h "+m+"m "+s+"s";
+}
+
+setInterval(updateVault,1000);
+updateVault();
+
+/* TOGGLE (UNCHANGED) */
+function toggle(id){
+let e=document.getElementById(id);
+e.style.display = (e.style.display==="block") ? "none" : "block";
+}
+
+/* FIXED ONLY THIS PART */
+const reasons = [
+"💖 Your smile always brings smile to my face .",
+"🥔 You're my only Potatoooo.",
+"✨ You make every moment magical and special.",
+"🌸 You bring peace to my existance.",
+"❤️ Your extremely pure and and obsessivly hot.",
+"☀️ Your my salvation."
+];
+
+function showReason(){
+let e = document.getElementById("reason");
+
+e.innerHTML =
+"💖 " +
+reasons[Math.floor(Math.random()*reasons.length)] +
+" 💖";
+
+e.style.display = "block";
+e.style.opacity = "1";
+}
+
+/* HEARTS (UNCHANGED) */
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},400);
+
+/* PHOTO SLIDESHOW */
+let photos = [
+"photo1.jpg",
+"photo2.jpg",
+"photo3.jpg"
+];
+
+let i = 0;
+
+setInterval(()=>{
+let img = document.getElementById("slide");
+if(!img) return;
+
+i = (i + 1) % photos.length;
+img.src = photos[i];
+},3000);
+
+function gift(){
+    let g = document.getElementById("giftmsg");
+    if(!g) return;
+
+    g.style.display = "block";
+    g.style.opacity = "1";
+}
+</script>
+
+</body>
+</html>
